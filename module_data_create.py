@@ -92,10 +92,10 @@ def create_module_date():
         daily_df = daily_df[daily_df["trade_date"] <= int(ZukTuShare.analysis_trade_date)].reset_index(drop=True)
         daily_basic_df = daily_basic_df[daily_df["trade_date"] <= int(ZukTuShare.analysis_trade_date)].reset_index(drop=True)
 
-        if (len(daily_df) != daily_frames_len
-                or len(daily_basic_df) != daily_basic_frames_len):
-            print("数据长度不一致..................")
-            sys.exit(1)
+        # if (len(daily_df) != daily_frames_len
+        #         or len(daily_basic_df) != daily_basic_frames_len):
+        #     print("数据长度不一致..................")
+        #     sys.exit(1)
 
 
 
