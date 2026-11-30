@@ -6,8 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="2946958f-5fdf-4b30-a60d-b621f3cab651" name="Changes" comment="commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ZukTuShare.py" beforeDir="false" afterPath="$PROJECT_DIR$/ZukTuShare.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/all_stocks.csv" beforeDir="false" afterPath="$PROJECT_DIR$/all_stocks.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000001_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000001_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000002_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000002_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000006_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000006_SZ/2026.csv" afterDir="false" />
@@ -3197,6 +3195,7 @@
       <change beforePath="$PROJECT_DIR$/daily/600378_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600378_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600379_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600379_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600380_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600380_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily/600381_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600381_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600382_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600382_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600383_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600383_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600386_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600386_SH/2026.csv" afterDir="false" />
@@ -4204,6 +4203,7 @@
       <change beforePath="$PROJECT_DIR$/daily/603393_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603393_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603395_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603395_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603396_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603396_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily/603398_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603398_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603399_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603399_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603400_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603400_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603402_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603402_SH/2026.csv" afterDir="false" />
@@ -8773,6 +8773,7 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/600378_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600378_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600379_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600379_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600380_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600380_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/600381_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600381_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600382_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600382_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600383_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600383_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600386_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600386_SH/2026.csv" afterDir="false" />
@@ -9780,6 +9781,7 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/603393_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603393_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603395_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603395_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603396_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603396_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/603398_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603398_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603399_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603399_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603400_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603400_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603402_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603402_SH/2026.csv" afterDir="false" />
@@ -11590,6 +11592,7 @@
       <change beforePath="$PROJECT_DIR$/module/001217_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001218_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001219_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001220_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001221_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001222_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001223_SZ.csv" beforeDir="false" />
@@ -11603,10 +11606,12 @@
       <change beforePath="$PROJECT_DIR$/module/001233_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001234_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001236_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001237_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001238_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001239_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001255_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001256_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001257_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001258_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001259_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001260_SZ.csv" beforeDir="false" />
@@ -11618,6 +11623,7 @@
       <change beforePath="$PROJECT_DIR$/module/001277_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001278_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001279_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001280_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001282_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001283_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001285_SZ.csv" beforeDir="false" />
@@ -11634,6 +11640,7 @@
       <change beforePath="$PROJECT_DIR$/module/001308_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001309_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001311_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001312_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001313_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001314_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001316_SZ.csv" beforeDir="false" />
@@ -11643,6 +11650,7 @@
       <change beforePath="$PROJECT_DIR$/module/001322_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001323_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001324_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001325_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001326_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001328_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001330_SZ.csv" beforeDir="false" />
@@ -11658,9 +11666,11 @@
       <change beforePath="$PROJECT_DIR$/module/001358_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001359_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001360_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001365_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001366_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001367_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001368_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001369_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001373_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001376_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001378_SZ.csv" beforeDir="false" />
@@ -11673,7 +11683,9 @@
       <change beforePath="$PROJECT_DIR$/module/001389_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001390_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001391_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001393_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001395_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001396_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001400_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001696_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001872_SZ.csv" beforeDir="false" />
@@ -13926,6 +13938,7 @@
       <change beforePath="$PROJECT_DIR$/module/301439_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301446_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301448_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301449_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301456_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301458_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301459_SZ.csv" beforeDir="false" />
@@ -13950,6 +13963,7 @@
       <change beforePath="$PROJECT_DIR$/module/301510_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301511_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301512_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301513_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301515_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301516_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301517_SZ.csv" beforeDir="false" />
@@ -13961,6 +13975,7 @@
       <change beforePath="$PROJECT_DIR$/module/301526_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301528_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301529_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301531_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301533_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301535_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301536_SZ.csv" beforeDir="false" />
@@ -13999,6 +14014,7 @@
       <change beforePath="$PROJECT_DIR$/module/301595_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301596_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301598_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301599_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301600_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301601_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301602_SZ.csv" beforeDir="false" />
@@ -14026,8 +14042,15 @@
       <change beforePath="$PROJECT_DIR$/module/301658_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301662_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301665_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301666_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301667_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301668_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/301678_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301680_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301682_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301683_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301687_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/301696_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/302132_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/600000_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/600004_SH.csv" beforeDir="false" />
@@ -14820,6 +14843,7 @@
       <change beforePath="$PROJECT_DIR$/module/601107_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/601108_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/601111_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/601112_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/601113_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/601116_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/601117_SH.csv" beforeDir="false" />
@@ -15206,6 +15230,7 @@
       <change beforePath="$PROJECT_DIR$/module/603237_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603238_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603239_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603248_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603255_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603256_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603257_SH.csv" beforeDir="false" />
@@ -15231,12 +15256,14 @@
       <change beforePath="$PROJECT_DIR$/module/603281_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603282_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603283_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603284_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603285_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603286_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603288_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603289_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603290_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603291_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603293_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603296_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603297_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603298_SH.csv" beforeDir="false" />
@@ -15284,6 +15311,7 @@
       <change beforePath="$PROJECT_DIR$/module/603348_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603350_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603351_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603352_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603353_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603355_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603356_SH.csv" beforeDir="false" />
@@ -15321,17 +15349,21 @@
       <change beforePath="$PROJECT_DIR$/module/603398_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603399_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603400_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603402_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603406_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603407_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603408_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603409_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603416_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603418_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603421_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603429_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603435_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603439_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603444_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603456_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603458_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/603459_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603466_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603477_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/603486_SH.csv" beforeDir="false" />
@@ -16218,6 +16250,7 @@
       <change beforePath="$PROJECT_DIR$/module/688630_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688631_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688633_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688635_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688636_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688638_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688639_SH.csv" beforeDir="false" />
@@ -16270,6 +16303,7 @@
       <change beforePath="$PROJECT_DIR$/module/688709_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688710_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688711_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688712_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688716_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688717_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688718_SH.csv" beforeDir="false" />
@@ -16299,16 +16333,31 @@
       <change beforePath="$PROJECT_DIR$/module/688777_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688778_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688779_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688781_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688783_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688785_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688786_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688787_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688788_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688789_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688790_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688793_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688795_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688796_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688798_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688799_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688800_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688802_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688805_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688807_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688808_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688809_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688811_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688813_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688816_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688818_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688819_SH.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/688820_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/688981_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/689009_SH.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920000_BJ.csv" beforeDir="false" />
@@ -16321,6 +16370,8 @@
       <change beforePath="$PROJECT_DIR$/module/920008_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920009_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920010_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920011_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920012_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920014_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920015_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920016_BJ.csv" beforeDir="false" />
@@ -16333,13 +16384,19 @@
       <change beforePath="$PROJECT_DIR$/module/920023_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920026_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920027_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920028_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920029_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920030_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920033_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920035_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920036_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920037_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920039_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920045_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920046_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920047_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920050_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920055_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920056_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920057_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920058_BJ.csv" beforeDir="false" />
@@ -16348,16 +16405,21 @@
       <change beforePath="$PROJECT_DIR$/module/920062_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920066_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920068_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920069_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920075_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920076_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920077_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920078_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920080_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920082_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920086_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920087_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920088_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920089_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920090_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920091_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920092_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920096_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920098_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920099_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920100_BJ.csv" beforeDir="false" />
@@ -16369,9 +16431,12 @@
       <change beforePath="$PROJECT_DIR$/module/920112_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920116_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920118_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920119_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920121_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920122_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920123_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920124_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920125_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920128_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920130_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920132_BJ.csv" beforeDir="false" />
@@ -16380,25 +16445,42 @@
       <change beforePath="$PROJECT_DIR$/module/920146_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920149_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920152_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920156_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920158_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920159_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920160_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920161_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920163_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920166_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920167_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920168_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920169_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920171_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920174_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920175_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920177_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920178_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920179_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920180_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920181_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920183_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920184_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920185_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920186_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920187_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920188_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920190_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920191_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920195_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920198_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920199_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920200_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920204_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920207_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920208_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920212_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920218_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920220_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920221_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920223_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920225_BJ.csv" beforeDir="false" />
@@ -16594,16 +16676,23 @@
       <change beforePath="$PROJECT_DIR$/module/920982_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920985_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920992_BJ.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261120.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261120.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261123.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261123.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261124.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261124.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261125.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261125.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261126.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261126.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261127.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261127.csv" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -16620,6 +16709,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.checker_date.executor&quot;: &quot;Debug&quot;,
     &quot;Python.compare.executor&quot;: &quot;Run&quot;,
     &quot;Python.download_daily.executor&quot;: &quot;Run&quot;,
     &quot;Python.download_daily_basic.executor&quot;: &quot;Run&quot;,
@@ -16775,158 +16865,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1790689908216</updated>
-    </task>
-    <task id="LOCAL-00028" summary="commit">
-      <option name="closed" value="true" />
-      <created>1792652723830</created>
-      <option name="number" value="00028" />
-      <option name="presentableId" value="LOCAL-00028" />
-      <option name="project" value="LOCAL" />
-      <updated>1792652723830</updated>
-    </task>
-    <task id="LOCAL-00029" summary="commit">
-      <option name="closed" value="true" />
-      <created>1792668735962</created>
-      <option name="number" value="00029" />
-      <option name="presentableId" value="LOCAL-00029" />
-      <option name="project" value="LOCAL" />
-      <updated>1792668735962</updated>
-    </task>
-    <task id="LOCAL-00030" summary="commit">
-      <option name="closed" value="true" />
-      <created>1792753437488</created>
-      <option name="number" value="00030" />
-      <option name="presentableId" value="LOCAL-00030" />
-      <option name="project" value="LOCAL" />
-      <updated>1792753437488</updated>
-    </task>
-    <task id="LOCAL-00031" summary="commit">
-      <option name="closed" value="true" />
-      <created>1792753478129</created>
-      <option name="number" value="00031" />
-      <option name="presentableId" value="LOCAL-00031" />
-      <option name="project" value="LOCAL" />
-      <updated>1792753478129</updated>
-    </task>
-    <task id="LOCAL-00032" summary="commit">
-      <option name="closed" value="true" />
-      <created>1792998186955</created>
-      <option name="number" value="00032" />
-      <option name="presentableId" value="LOCAL-00032" />
-      <option name="project" value="LOCAL" />
-      <updated>1792998186955</updated>
-    </task>
-    <task id="LOCAL-00033" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793011084156</created>
-      <option name="number" value="00033" />
-      <option name="presentableId" value="LOCAL-00033" />
-      <option name="project" value="LOCAL" />
-      <updated>1793011084156</updated>
-    </task>
-    <task id="LOCAL-00034" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793084626974</created>
-      <option name="number" value="00034" />
-      <option name="presentableId" value="LOCAL-00034" />
-      <option name="project" value="LOCAL" />
-      <updated>1793084626974</updated>
-    </task>
-    <task id="LOCAL-00035" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793097770973</created>
-      <option name="number" value="00035" />
-      <option name="presentableId" value="LOCAL-00035" />
-      <option name="project" value="LOCAL" />
-      <updated>1793097770973</updated>
-    </task>
-    <task id="LOCAL-00036" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793171629640</created>
-      <option name="number" value="00036" />
-      <option name="presentableId" value="LOCAL-00036" />
-      <option name="project" value="LOCAL" />
-      <updated>1793171629640</updated>
-    </task>
-    <task id="LOCAL-00037" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793183958167</created>
-      <option name="number" value="00037" />
-      <option name="presentableId" value="LOCAL-00037" />
-      <option name="project" value="LOCAL" />
-      <updated>1793183958167</updated>
-    </task>
-    <task id="LOCAL-00038" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793257772566</created>
-      <option name="number" value="00038" />
-      <option name="presentableId" value="LOCAL-00038" />
-      <option name="project" value="LOCAL" />
-      <updated>1793257772566</updated>
-    </task>
-    <task id="LOCAL-00039" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793271862800</created>
-      <option name="number" value="00039" />
-      <option name="presentableId" value="LOCAL-00039" />
-      <option name="project" value="LOCAL" />
-      <updated>1793271862800</updated>
-    </task>
-    <task id="LOCAL-00040" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793358761385</created>
-      <option name="number" value="00040" />
-      <option name="presentableId" value="LOCAL-00040" />
-      <option name="project" value="LOCAL" />
-      <updated>1793358761385</updated>
-    </task>
-    <task id="LOCAL-00041" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793358869776</created>
-      <option name="number" value="00041" />
-      <option name="presentableId" value="LOCAL-00041" />
-      <option name="project" value="LOCAL" />
-      <updated>1793358869776</updated>
-    </task>
-    <task id="LOCAL-00042" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793619168952</created>
-      <option name="number" value="00042" />
-      <option name="presentableId" value="LOCAL-00042" />
-      <option name="project" value="LOCAL" />
-      <updated>1793619168952</updated>
-    </task>
-    <task id="LOCAL-00043" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793619299853</created>
-      <option name="number" value="00043" />
-      <option name="presentableId" value="LOCAL-00043" />
-      <option name="project" value="LOCAL" />
-      <updated>1793619299853</updated>
-    </task>
-    <task id="LOCAL-00044" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793689867239</created>
-      <option name="number" value="00044" />
-      <option name="presentableId" value="LOCAL-00044" />
-      <option name="project" value="LOCAL" />
-      <updated>1793689867239</updated>
-    </task>
-    <task id="LOCAL-00045" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793700174671</created>
-      <option name="number" value="00045" />
-      <option name="presentableId" value="LOCAL-00045" />
-      <option name="project" value="LOCAL" />
-      <updated>1793700174672</updated>
-    </task>
-    <task id="LOCAL-00046" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793776701069</created>
-      <option name="number" value="00046" />
-      <option name="presentableId" value="LOCAL-00046" />
-      <option name="project" value="LOCAL" />
-      <updated>1793776701069</updated>
     </task>
     <task id="LOCAL-00047" summary="commit">
       <option name="closed" value="true" />
@@ -17168,7 +17106,159 @@
       <option name="project" value="LOCAL" />
       <updated>1795693359628</updated>
     </task>
-    <option name="localTasksCounter" value="77" />
+    <task id="LOCAL-00077" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795847692708</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1795847692708</updated>
+    </task>
+    <task id="LOCAL-00078" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795847859458</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1795847859458</updated>
+    </task>
+    <task id="LOCAL-00079" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795851135142</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1795851135142</updated>
+    </task>
+    <task id="LOCAL-00080" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795851624851</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1795851624851</updated>
+    </task>
+    <task id="LOCAL-00081" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795852731863</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1795852731863</updated>
+    </task>
+    <task id="LOCAL-00082" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795852988787</created>
+      <option name="number" value="00082" />
+      <option name="presentableId" value="LOCAL-00082" />
+      <option name="project" value="LOCAL" />
+      <updated>1795852988787</updated>
+    </task>
+    <task id="LOCAL-00083" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853087958</created>
+      <option name="number" value="00083" />
+      <option name="presentableId" value="LOCAL-00083" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853087958</updated>
+    </task>
+    <task id="LOCAL-00084" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853171025</created>
+      <option name="number" value="00084" />
+      <option name="presentableId" value="LOCAL-00084" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853171025</updated>
+    </task>
+    <task id="LOCAL-00085" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853231363</created>
+      <option name="number" value="00085" />
+      <option name="presentableId" value="LOCAL-00085" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853231363</updated>
+    </task>
+    <task id="LOCAL-00086" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853282552</created>
+      <option name="number" value="00086" />
+      <option name="presentableId" value="LOCAL-00086" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853282552</updated>
+    </task>
+    <task id="LOCAL-00087" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853484365</created>
+      <option name="number" value="00087" />
+      <option name="presentableId" value="LOCAL-00087" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853484365</updated>
+    </task>
+    <task id="LOCAL-00088" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853530937</created>
+      <option name="number" value="00088" />
+      <option name="presentableId" value="LOCAL-00088" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853530937</updated>
+    </task>
+    <task id="LOCAL-00089" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795853920541</created>
+      <option name="number" value="00089" />
+      <option name="presentableId" value="LOCAL-00089" />
+      <option name="project" value="LOCAL" />
+      <updated>1795853920541</updated>
+    </task>
+    <task id="LOCAL-00090" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795854261766</created>
+      <option name="number" value="00090" />
+      <option name="presentableId" value="LOCAL-00090" />
+      <option name="project" value="LOCAL" />
+      <updated>1795854261766</updated>
+    </task>
+    <task id="LOCAL-00091" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795854550645</created>
+      <option name="number" value="00091" />
+      <option name="presentableId" value="LOCAL-00091" />
+      <option name="project" value="LOCAL" />
+      <updated>1795854550645</updated>
+    </task>
+    <task id="LOCAL-00092" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795867307869</created>
+      <option name="number" value="00092" />
+      <option name="presentableId" value="LOCAL-00092" />
+      <option name="project" value="LOCAL" />
+      <updated>1795867307869</updated>
+    </task>
+    <task id="LOCAL-00093" summary="commit">
+      <option name="closed" value="true" />
+      <created>1795925502720</created>
+      <option name="number" value="00093" />
+      <option name="presentableId" value="LOCAL-00093" />
+      <option name="project" value="LOCAL" />
+      <updated>1795925502720</updated>
+    </task>
+    <task id="LOCAL-00094" summary="commit">
+      <option name="closed" value="true" />
+      <created>1796038140928</created>
+      <option name="number" value="00094" />
+      <option name="presentableId" value="LOCAL-00094" />
+      <option name="project" value="LOCAL" />
+      <updated>1796038140928</updated>
+    </task>
+    <task id="LOCAL-00095" summary="commit">
+      <option name="closed" value="true" />
+      <created>1796038211231</created>
+      <option name="number" value="00095" />
+      <option name="presentableId" value="LOCAL-00095" />
+      <option name="project" value="LOCAL" />
+      <updated>1796038211231</updated>
+    </task>
+    <option name="localTasksCounter" value="96" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -17185,8 +17275,23 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/module_data_create.py</url>
-          <line>167</line>
-          <option name="timeStamp" value="2" />
+          <line>101</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/module_data_create.py</url>
+          <line>43</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/module_data_create.py</url>
+          <line>91</line>
+          <option name="timeStamp" value="13" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/module_data_create.py</url>
+          <line>88</line>
+          <option name="timeStamp" value="14" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
