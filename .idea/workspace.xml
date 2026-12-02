@@ -222,7 +222,6 @@
       <change beforePath="$PROJECT_DIR$/daily/000692_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000692_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000695_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000695_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000697_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000697_SZ/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily/000698_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000698_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000700_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000700_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000701_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000701_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000702_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000702_SZ/2026.csv" afterDir="false" />
@@ -1831,6 +1830,7 @@
       <change beforePath="$PROJECT_DIR$/daily/300363_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300363_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300364_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300364_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300365_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300365_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily/300366_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300366_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300368_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300368_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300369_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300369_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300370_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300370_SZ/2026.csv" afterDir="false" />
@@ -2114,6 +2114,7 @@
       <change beforePath="$PROJECT_DIR$/daily/300660_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300660_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300661_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300661_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300662_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300662_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily/300663_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300663_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300664_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300664_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300665_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300665_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/300666_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/300666_SZ/2026.csv" afterDir="false" />
@@ -5795,7 +5796,6 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/000692_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000692_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/000695_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000695_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/000697_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000697_SZ/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily_basic/000698_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000698_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/000700_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000700_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/000701_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000701_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/000702_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/000702_SZ/2026.csv" afterDir="false" />
@@ -7072,6 +7072,42 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/003042_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/003042_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/003043_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/003043_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/003816_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/003816_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200011_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200011_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200012_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200012_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200017_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200017_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200019_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200019_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200020_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200020_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200025_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200025_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200026_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200026_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200028_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200028_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200029_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200029_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200030_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200030_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200037_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200037_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200045_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200045_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200055_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200055_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200056_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200056_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200058_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200058_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200429_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200429_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200468_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200468_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200488_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200488_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200505_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200505_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200512_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200512_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200521_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200521_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200530_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200530_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200539_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200539_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200541_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200541_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200550_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200550_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200553_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200553_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200570_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200570_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200581_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200581_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200596_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200596_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200625_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200625_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200725_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200725_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200726_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200726_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200761_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200761_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200869_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200869_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/200992_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/200992_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/201872_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/201872_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300001_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300001_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300002_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300002_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300003_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300003_SZ/2026.csv" afterDir="false" />
@@ -7404,6 +7440,7 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/300363_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300363_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300364_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300364_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300365_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300365_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/300366_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300366_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300368_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300368_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300369_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300369_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300370_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300370_SZ/2026.csv" afterDir="false" />
@@ -7687,6 +7724,7 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/300660_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300660_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300661_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300661_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300662_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300662_SZ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/300663_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300663_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300664_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300664_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300665_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300665_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/300666_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/300666_SZ/2026.csv" afterDir="false" />
@@ -10795,6 +10833,47 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/688837_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/688837_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/688981_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/688981_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/689009_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/689009_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900901_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900901_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900902_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900902_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900903_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900903_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900904_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900904_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900905_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900905_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900906_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900906_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900908_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900908_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900909_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900909_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900910_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900910_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900911_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900911_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900912_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900912_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900913_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900913_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900914_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900914_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900915_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900915_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900916_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900916_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900917_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900917_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900918_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900918_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900920_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900920_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900921_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900921_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900922_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900922_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900923_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900923_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900924_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900924_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900925_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900925_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900926_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900926_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900927_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900927_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900928_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900928_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900929_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900929_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900932_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900932_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900934_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900934_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900936_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900936_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900937_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900937_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900938_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900938_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900939_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900939_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900940_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900940_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900941_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900941_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900942_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900942_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900943_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900943_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900945_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900945_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900946_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900946_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900947_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900947_SH/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/900948_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/900948_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920000_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920000_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920001_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920001_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920002_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920002_BJ/2026.csv" afterDir="false" />
@@ -16466,6 +16545,7 @@
       <change beforePath="$PROJECT_DIR$/module/920199_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920200_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920204_BJ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/920206_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920207_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920208_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920211_BJ.csv" beforeDir="false" />
@@ -16667,11 +16747,6 @@
       <change beforePath="$PROJECT_DIR$/module/920982_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920985_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920992_BJ.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261124.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261124.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261125.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261125.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261126.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261126.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261127.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261127.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261130.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261130.csv" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16856,22 +16931,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1790689908216</updated>
-    </task>
-    <task id="LOCAL-00049" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793874479118</created>
-      <option name="number" value="00049" />
-      <option name="presentableId" value="LOCAL-00049" />
-      <option name="project" value="LOCAL" />
-      <updated>1793874479118</updated>
-    </task>
-    <task id="LOCAL-00050" summary="commit">
-      <option name="closed" value="true" />
-      <created>1793880398324</created>
-      <option name="number" value="00050" />
-      <option name="presentableId" value="LOCAL-00050" />
-      <option name="project" value="LOCAL" />
-      <updated>1793880398324</updated>
     </task>
     <task id="LOCAL-00051" summary="commit">
       <option name="closed" value="true" />
@@ -17249,7 +17308,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796124952374</updated>
     </task>
-    <option name="localTasksCounter" value="98" />
+    <task id="LOCAL-00098" summary="commit">
+      <option name="closed" value="true" />
+      <created>1796210538538</created>
+      <option name="number" value="00098" />
+      <option name="presentableId" value="LOCAL-00098" />
+      <option name="project" value="LOCAL" />
+      <updated>1796210538538</updated>
+    </task>
+    <task id="LOCAL-00099" summary="commit">
+      <option name="closed" value="true" />
+      <created>1796210562181</created>
+      <option name="number" value="00099" />
+      <option name="presentableId" value="LOCAL-00099" />
+      <option name="project" value="LOCAL" />
+      <updated>1796210562181</updated>
+    </task>
+    <option name="localTasksCounter" value="100" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
