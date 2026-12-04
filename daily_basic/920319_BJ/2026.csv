@@ -1,2 +1,3 @@
-Unnamed: 0,ts_code,name,trade_date,close,turnover_rate,turnover_rate_f,volume_ratio,pe,pe_ttm,pb,ps,ps_ttm,dv_ratio,dv_ttm,total_share,float_share,free_share,total_mv,circ_mv,limit_status
-0,920319.BJ,N天广实,20261203,71.97,59.7878,63.334,,,,48.4338,44.7185,44.7185,,,7977.4791,1098.6598,1037.1435,574139.1708,79070.5458,1
+ts_code,name,trade_date,close,turnover_rate,turnover_rate_f,volume_ratio,pe,pe_ttm,pb,ps,ps_ttm,dv_ratio,dv_ttm,total_share,float_share,free_share,total_mv,circ_mv,limit_status
+920319.BJ,天广实,20261204,64.0,33.5632,35.5539,,,,43.0702,39.7664,39.7664,,,7977.4791,1098.6598,1037.1435,510558.6624,70314.2272,4
+920319.BJ,N天广实,20261203,71.97,59.7878,63.334,,,,48.4338,44.7185,44.7185,,,7977.4791,1098.6598,1037.1435,574139.1708,79070.5458,1
