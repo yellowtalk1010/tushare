@@ -1,5 +1,6 @@
 {"createtime":"20261219","dangersDesc":"2026年11月，证监会立案调查","stockCode":"000520.SZ","stockName":"凤凰航运"}
 {"createtime":"20261218","dangersDesc":"2026年6月，证监会立案调查","stockCode":"000603.SZ","stockName":"盛达资源"}
+{"createtime":"20261219","dangersDesc":"股票面值20个交易日低于1元，退市风险","stockCode":"000656.SZ","stockName":"金科股份"}
 {"createtime":"20261218","dangersDesc":"2026年4月，证监会立案调查","stockCode":"000818.SZ","stockName":"航锦科技"}
 {"createtime":"20261219","dangersDesc":"2026年12月，证监会立案调查","stockCode":"000937.SZ","stockName":"冀中能源"}
 {"createtime":"20261219","dangersDesc":"2026年7月，证监会立案调查","stockCode":"000980.SZ","stockName":"众泰汽车"}
@@ -26,8 +27,9 @@
 {"createtime":"20261219","dangersDesc":"2026年7月，证监会立案调查","stockCode":"603636.SH","stockName":"南威软件"}
 {"createtime":"20261218","dangersDesc":"2026年1月，证监会立案调查","stockCode":"605255.SH","stockName":"天普股份"}
 {"createtime":"20261219","dangersDesc":"2026年12月，证监会立案调查","stockCode":"688246.SH","stockName":"嘉和美康"}
-{"createtime":"20261219","dangersDesc":"2026年10月，证监会立案调查","stockCode":"688573.SH","stockName":"信宇人"}
+{"createtime":"20261219","dangersDesc":"\t2026年10月，证监会立案调查","stockCode":"688573.SH","stockName":"信宇人"}
 {"createtime":"20261219","dangersDesc":"2026年11月，证监会立案调查","stockCode":"688613.SH","stockName":"奥精医疗"}
 {"createtime":"20261219","dangersDesc":"2026年12月，证监会立案调查","stockCode":"920152.BJ","stockName":"昆工科技"}
 {"createtime":"20261219","dangersDesc":"2026年8月，证监会立案调查","stockCode":"920405.BJ","stockName":"海希通讯"}
 {"createtime":"20261219","dangersDesc":"2026年11月，证监会立案调查","stockCode":"920593.BJ","stockName":"鼎智科技"}
+{"createtime":"20261219","dangersDesc":"啊","stockCode":"万辰集团","stockName":"未知（可能是转债代码）"}
