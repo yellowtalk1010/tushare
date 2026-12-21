@@ -5,10 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2946958f-5fdf-4b30-a60d-b621f3cab651" name="Changes" comment="commit">
-      <change afterPath="$PROJECT_DIR$/dangers/readme.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ZukTuShare.py" beforeDir="false" afterPath="$PROJECT_DIR$/ZukTuShare.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/all_stocks.csv" beforeDir="false" afterPath="$PROJECT_DIR$/all_stocks.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000001_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000001_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000002_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000002_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/000006_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/000006_SZ/2026.csv" afterDir="false" />
@@ -2506,7 +2503,6 @@
       <change beforePath="$PROJECT_DIR$/daily/301070_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301070_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/301071_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301071_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/301072_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301072_SZ/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily/301073_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301073_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/301075_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301075_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/301076_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301076_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/301077_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/301077_SZ/2026.csv" afterDir="false" />
@@ -3264,7 +3260,6 @@
       <change beforePath="$PROJECT_DIR$/daily/600488_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600488_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600489_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600489_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600490_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600490_SH/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily/600491_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600491_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600493_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600493_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600495_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600495_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/600496_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/600496_SH/2026.csv" afterDir="false" />
@@ -4014,7 +4009,6 @@
       <change beforePath="$PROJECT_DIR$/daily/603155_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603155_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603156_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603156_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603158_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603158_SH/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily/603159_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603159_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603160_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603160_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603161_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603161_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/603162_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/603162_SH/2026.csv" afterDir="false" />
@@ -5299,6 +5293,7 @@
       <change beforePath="$PROJECT_DIR$/daily/920092_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920092_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/920093_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920093_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/920096_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920096_BJ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily/920097_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920097_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/920098_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920098_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/920099_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920099_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily/920100_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily/920100_BJ/2026.csv" afterDir="false" />
@@ -8083,7 +8078,6 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/301070_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301070_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/301071_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301071_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/301072_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301072_SZ/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily_basic/301073_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301073_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/301075_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301075_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/301076_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301076_SZ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/301077_SZ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/301077_SZ/2026.csv" afterDir="false" />
@@ -8841,7 +8835,6 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/600488_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600488_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600489_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600489_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600490_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600490_SH/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily_basic/600491_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600491_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600493_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600493_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600495_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600495_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/600496_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/600496_SH/2026.csv" afterDir="false" />
@@ -9591,7 +9584,6 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/603155_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603155_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603156_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603156_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603158_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603158_SH/2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/daily_basic/603159_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603159_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603160_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603160_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603161_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603161_SH/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/603162_SH/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/603162_SH/2026.csv" afterDir="false" />
@@ -10876,6 +10868,7 @@
       <change beforePath="$PROJECT_DIR$/daily_basic/920092_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920092_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920093_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920093_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920096_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920096_BJ/2026.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/daily_basic/920097_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920097_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920098_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920098_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920099_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920099_BJ/2026.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/daily_basic/920100_BJ/2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/daily_basic/920100_BJ/2026.csv" afterDir="false" />
@@ -11687,6 +11680,7 @@
       <change beforePath="$PROJECT_DIR$/module/001393_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001395_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001396_SZ.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/module/001399_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001400_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001696_SZ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/001872_SZ.csv" beforeDir="false" />
@@ -16683,11 +16677,6 @@
       <change beforePath="$PROJECT_DIR$/module/920982_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920985_BJ.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/module/920992_BJ.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261211.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261211.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261214.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261214.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261215.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261215.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261216.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261216.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261217.csv" beforeDir="false" afterPath="$PROJECT_DIR$/moneyflow/data/moneyflow_dc/20261217.csv" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16713,25 +16702,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.checker_date.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.compare.executor&quot;: &quot;Run&quot;,
-    &quot;Python.download_daily.executor&quot;: &quot;Run&quot;,
-    &quot;Python.download_daily_basic.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hm_detail.executor&quot;: &quot;Run&quot;,
-    &quot;Python.limit_list_d.executor&quot;: &quot;Run&quot;,
-    &quot;Python.module_data_create.executor&quot;: &quot;Run&quot;,
-    &quot;Python.moneyflow_dc.executor&quot;: &quot;Run&quot;,
-    &quot;Python.top_inst.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/development/github/tushare/111/gitee_zuktushare&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.checker_date.executor": "Debug",
+    "Python.compare.executor": "Run",
+    "Python.download_daily.executor": "Run",
+    "Python.download_daily_basic.executor": "Run",
+    "Python.hm_detail.executor": "Run",
+    "Python.limit_list_d.executor": "Run",
+    "Python.module_data_create.executor": "Run",
+    "Python.moneyflow_dc.executor": "Run",
+    "Python.top_inst.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/development/github/tushare/111/gitee_zuktushare"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\development\github\tushare\111\gitee_zuktushare" />
@@ -16872,86 +16861,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1790689908216</updated>
-    </task>
-    <task id="LOCAL-00057" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794312209805</created>
-      <option name="number" value="00057" />
-      <option name="presentableId" value="LOCAL-00057" />
-      <option name="project" value="LOCAL" />
-      <updated>1794312209805</updated>
-    </task>
-    <task id="LOCAL-00058" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794380530184</created>
-      <option name="number" value="00058" />
-      <option name="presentableId" value="LOCAL-00058" />
-      <option name="project" value="LOCAL" />
-      <updated>1794380530184</updated>
-    </task>
-    <task id="LOCAL-00059" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794395611645</created>
-      <option name="number" value="00059" />
-      <option name="presentableId" value="LOCAL-00059" />
-      <option name="project" value="LOCAL" />
-      <updated>1794395611645</updated>
-    </task>
-    <task id="LOCAL-00060" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794486062179</created>
-      <option name="number" value="00060" />
-      <option name="presentableId" value="LOCAL-00060" />
-      <option name="project" value="LOCAL" />
-      <updated>1794486062181</updated>
-    </task>
-    <task id="LOCAL-00061" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794486073150</created>
-      <option name="number" value="00061" />
-      <option name="presentableId" value="LOCAL-00061" />
-      <option name="project" value="LOCAL" />
-      <updated>1794486073150</updated>
-    </task>
-    <task id="LOCAL-00062" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794829412650</created>
-      <option name="number" value="00062" />
-      <option name="presentableId" value="LOCAL-00062" />
-      <option name="project" value="LOCAL" />
-      <updated>1794829412650</updated>
-    </task>
-    <task id="LOCAL-00063" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794829432754</created>
-      <option name="number" value="00063" />
-      <option name="presentableId" value="LOCAL-00063" />
-      <option name="project" value="LOCAL" />
-      <updated>1794829432754</updated>
-    </task>
-    <task id="LOCAL-00064" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794899958901</created>
-      <option name="number" value="00064" />
-      <option name="presentableId" value="LOCAL-00064" />
-      <option name="project" value="LOCAL" />
-      <updated>1794899958901</updated>
-    </task>
-    <task id="LOCAL-00065" summary="commit">
-      <option name="closed" value="true" />
-      <created>1794912312405</created>
-      <option name="number" value="00065" />
-      <option name="presentableId" value="LOCAL-00065" />
-      <option name="project" value="LOCAL" />
-      <updated>1794912312405</updated>
-    </task>
-    <task id="LOCAL-00066" summary="commit">
-      <option name="closed" value="true" />
-      <created>1795005379047</created>
-      <option name="number" value="00066" />
-      <option name="presentableId" value="LOCAL-00066" />
-      <option name="project" value="LOCAL" />
-      <updated>1795005379047</updated>
     </task>
     <task id="LOCAL-00067" summary="commit">
       <option name="closed" value="true" />
@@ -17265,7 +17174,87 @@
       <option name="project" value="LOCAL" />
       <updated>1797493638209</updated>
     </task>
-    <option name="localTasksCounter" value="106" />
+    <task id="LOCAL-00106" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797603345334</created>
+      <option name="number" value="00106" />
+      <option name="presentableId" value="LOCAL-00106" />
+      <option name="project" value="LOCAL" />
+      <updated>1797603345334</updated>
+    </task>
+    <task id="LOCAL-00107" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797603462510</created>
+      <option name="number" value="00107" />
+      <option name="presentableId" value="LOCAL-00107" />
+      <option name="project" value="LOCAL" />
+      <updated>1797603462510</updated>
+    </task>
+    <task id="LOCAL-00108" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797603526241</created>
+      <option name="number" value="00108" />
+      <option name="presentableId" value="LOCAL-00108" />
+      <option name="project" value="LOCAL" />
+      <updated>1797603526241</updated>
+    </task>
+    <task id="LOCAL-00109" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797608545401</created>
+      <option name="number" value="00109" />
+      <option name="presentableId" value="LOCAL-00109" />
+      <option name="project" value="LOCAL" />
+      <updated>1797608545401</updated>
+    </task>
+    <task id="LOCAL-00110" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797608853066</created>
+      <option name="number" value="00110" />
+      <option name="presentableId" value="LOCAL-00110" />
+      <option name="project" value="LOCAL" />
+      <updated>1797608853066</updated>
+    </task>
+    <task id="LOCAL-00111" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797610290208</created>
+      <option name="number" value="00111" />
+      <option name="presentableId" value="LOCAL-00111" />
+      <option name="project" value="LOCAL" />
+      <updated>1797610290209</updated>
+    </task>
+    <task id="LOCAL-00112" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797610360462</created>
+      <option name="number" value="00112" />
+      <option name="presentableId" value="LOCAL-00112" />
+      <option name="project" value="LOCAL" />
+      <updated>1797610360462</updated>
+    </task>
+    <task id="LOCAL-00113" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797611929332</created>
+      <option name="number" value="00113" />
+      <option name="presentableId" value="LOCAL-00113" />
+      <option name="project" value="LOCAL" />
+      <updated>1797611929332</updated>
+    </task>
+    <task id="LOCAL-00114" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797839738223</created>
+      <option name="number" value="00114" />
+      <option name="presentableId" value="LOCAL-00114" />
+      <option name="project" value="LOCAL" />
+      <updated>1797839738223</updated>
+    </task>
+    <task id="LOCAL-00115" summary="commit">
+      <option name="closed" value="true" />
+      <created>1797851960336</created>
+      <option name="number" value="00115" />
+      <option name="presentableId" value="LOCAL-00115" />
+      <option name="project" value="LOCAL" />
+      <updated>1797851960336</updated>
+    </task>
+    <option name="localTasksCounter" value="116" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
